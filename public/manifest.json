@@ -1,0 +1,26 @@
+{
+  "short_name": "Plantkart",
+  "name": "Plantkart - Buy Groceries Online",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "logo.jpg",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo.jpg",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#2e7d32",
+  "background_color": "#ffffff",
+  "description": "Plantkart lets you buy premium quality Groceries and essentials with doorstep delivery across India."
+}
